@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Book of Wheel — wisdom for people who should know better. Short, comical proverbs about academy life, running, work, money, relationships, and everyday foolishness." />
+  <title>The Book of Wheel</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay"></div>
+    <nav class="nav container">
+      <a href="#" class="brand">THE BOOK OF WHEEL</a>
+      <button class="menu-btn" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#verses">Verses</a>
+        <a href="#chapters">Chapters</a>
+        <a href="#about">About</a>
+      </div>
+    </nav>
+
+    <div class="hero-content container">
+      <p class="eyebrow">ANCIENT WISDOM • RECENTLY DISCOVERED</p>
+      <h1>The Book<br><span>of Wheel</span></h1>
+      <p class="tagline">Wisdom for people who should know better.</p>
+      <a href="#verses" class="primary-btn">Read the Wisdom</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="featured section" id="verses">
+      <div class="container">
+        <p class="section-label">THE FIRST SCROLL</p>
+        <h2>Wheel, Chapter One</h2>
+
+        <div class="verse-grid">
+          <article class="verse-card featured-card">
+            <div class="verse-number">WHEEL 1:1</div>
+            <blockquote>“Only hamsters run in a circle. If you keep ending up in the same place, change direction.”</blockquote>
+          </article>
+
+          <article class="verse-card">
+            <div class="verse-number">WHEEL 1:2</div>
+            <blockquote>“He who argues with a fool has volunteered for overtime.”</blockquote>
+          </article>
+
+          <article class="verse-card">
+            <div class="verse-number">WHEEL 1:3</div>
+            <blockquote>“Never chase what is running from you, unless it has your wallet.”</blockquote>
+          </article>
+
+          <article class="verse-card">
+            <div class="verse-number">WHEEL 1:4</div>
+            <blockquote>“The man who says, ‘I know a shortcut,’ should not be trusted with the GPS.”</blockquote>
+          </article>
+
+          <article class="verse-card">
+            <div class="verse-number">WHEEL 1:5</div>
+            <blockquote>“A fool and his money are easily separated, especially on payday.”</blockquote>
+          </article>
+
+          <article class="verse-card">
+            <div class="verse-number">WHEEL 1:6</div>
+            <blockquote>“He who ignores the red flag shall eventually wear it as a cape.”</blockquote>
+          </article>
+
+          <article class="verse-card">
+            <div class="verse-number">WHEEL 1:7</div>
+            <blockquote>“The body that skips training today shall negotiate with the stairs tomorrow.”</blockquote>
+          </article>
+
+          <article class="verse-card">
+            <div class="verse-number">WHEEL 1:8</div>
+            <blockquote>“If the instructor says ‘one more,’ prepare thyself for seven.”</blockquote>
+          </article>
+
+          <article class="verse-card">
+            <div class="verse-number">WHEEL 1:9</div>
+            <blockquote>“Blessed is the recruit who packed everything the night before, for morning has no mercy.”</blockquote>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapters section" id="chapters">
+      <div class="container">
+        <p class="section-label">BOOKS YET TO BE WRITTEN</p>
+        <h2>Future Chapters</h2>
+        <div class="chapter-list">
+          <div class="chapter"><span>01</span><h3>On Running & Exercise</h3><p>For those who discover wisdom somewhere around the second lap.</p></div>
+          <div class="chapter"><span>02</span><h3>On Academy Life</h3><p>Lessons learned through sweat, repetition, and mysterious instructions.</p></div>
+          <div class="chapter"><span>03</span><h3>On Foolishness</h3><p>A subject with unlimited source material.</p></div>
+          <div class="chapter"><span>04</span><h3>On Money</h3><p>Payday arrives swiftly. Bills arrive swifter.</p></div>
+          <div class="chapter"><span>05</span><h3>On Relationships</h3><p>Red flags, group chats, and the wisdom of choosing silence.</p></div>
+          <div class="chapter"><span>06</span><h3>On Mindin’ Thy Business</h3><p>Peace often begins where unnecessary involvement ends.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="random-section section">
+      <div class="container random-box">
+        <p class="section-label">SEEK WISDOM</p>
+        <h2>Receive a Random Wheel</h2>
+        <p id="randomVerse">Press the button and the Wheel shall speak.</p>
+        <button class="primary-btn" onclick="showRandomVerse()">Consult the Wheel</button>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container narrow">
+        <p class="section-label">ABOUT THIS GREAT WORK</p>
+        <h2>What is The Book of Wheel?</h2>
+        <p>
+          The Book of Wheel is a growing collection of short, comical proverbs inspired by everyday life:
+          academy training, running, work, money, relationships, bad decisions, and the strange wisdom that
+          usually arrives five minutes too late.
+        </p>
+        <p>
+          It should not be confused with ancient scripture. The wisdom is questionable, the lessons are modern,
+          and the Wheel is always turning.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>THE BOOK OF WHEEL</strong>
+        <p>Wisdom for people who should know better.</p>
+      </div>
+      <p>© <span id="year"></span> The Book of Wheel</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
